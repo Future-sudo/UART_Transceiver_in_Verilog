@@ -1,0 +1,25 @@
+# Vivado build output
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+
+# Generated files
+*.log
+*.jou
+*.pb
+*.bit
+*.rpt
+*.dcp
+*.wdb
+*.xpr.backup
+*.backup
+*.tar
+*.zip
+
+# OS / editor files
+.DS_Store
+*.swp
+*~
